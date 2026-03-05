@@ -1,0 +1,76 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PhamAnhTuan\\Ky8\\CongNghe.Net\\lab04\\Lab-04-SuDungCongCuTreeview\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8EAE6A91-B081-CD3A-A9CA-3EDC241EAFB1}|Lab-04-SuDungCongCuTreeview.csproj|d:\\phamanhtuan\\ky8\\congnghe.net\\lab04\\lab-04-sudungcongcutreeview\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EAE6A91-B081-CD3A-A9CA-3EDC241EAFB1}|Lab-04-SuDungCongCuTreeview.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EAE6A91-B081-CD3A-A9CA-3EDC241EAFB1}|Lab-04-SuDungCongCuTreeview.csproj|d:\\phamanhtuan\\ky8\\congnghe.net\\lab04\\lab-04-sudungcongcutreeview\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8EAE6A91-B081-CD3A-A9CA-3EDC241EAFB1}|Lab-04-SuDungCongCuTreeview.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE590F93-FEAA-4D79-86EF-BBD6C422C3BE}|Lab-04-SuDungCongCuTreeview.csproj|D:\\PhamAnhTuan\\Ky8\\CongNghe.Net\\lab04\\Lab-04-SuDungCongCuTreeview\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE590F93-FEAA-4D79-86EF-BBD6C422C3BE}|Lab-04-SuDungCongCuTreeview.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\PhamAnhTuan\\Ky8\\CongNghe.Net\\lab04\\Lab-04-SuDungCongCuTreeview\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\PhamAnhTuan\\Ky8\\CongNghe.Net\\lab04\\Lab-04-SuDungCongCuTreeview\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T12:08:44.436Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\PhamAnhTuan\\Ky8\\CongNghe.Net\\lab04\\Lab-04-SuDungCongCuTreeview\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\PhamAnhTuan\\Ky8\\CongNghe.Net\\lab04\\Lab-04-SuDungCongCuTreeview\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T11:32:47.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\PhamAnhTuan\\Ky8\\CongNghe.Net\\lab04\\Lab-04-SuDungCongCuTreeview\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\PhamAnhTuan\\Ky8\\CongNghe.Net\\lab04\\Lab-04-SuDungCongCuTreeview\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T11:12:41.378Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

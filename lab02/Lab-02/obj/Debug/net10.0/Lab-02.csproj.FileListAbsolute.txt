@@ -1,0 +1,14 @@
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab02\Lab-02\bin\Debug\net10.0\Lab-02.exe
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab02\Lab-02\bin\Debug\net10.0\Lab-02.deps.json
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab02\Lab-02\bin\Debug\net10.0\Lab-02.runtimeconfig.json
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab02\Lab-02\bin\Debug\net10.0\Lab-02.dll
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab02\Lab-02\bin\Debug\net10.0\Lab-02.pdb
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab02\Lab-02\obj\Debug\net10.0\Lab-02.GeneratedMSBuildEditorConfig.editorconfig
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab02\Lab-02\obj\Debug\net10.0\Lab-02.AssemblyInfoInputs.cache
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab02\Lab-02\obj\Debug\net10.0\Lab-02.AssemblyInfo.cs
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab02\Lab-02\obj\Debug\net10.0\Lab-02.csproj.CoreCompileInputs.cache
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab02\Lab-02\obj\Debug\net10.0\Lab-02.dll
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab02\Lab-02\obj\Debug\net10.0\refint\Lab-02.dll
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab02\Lab-02\obj\Debug\net10.0\Lab-02.pdb
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab02\Lab-02\obj\Debug\net10.0\Lab-02.genruntimeconfig.cache
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab02\Lab-02\obj\Debug\net10.0\ref\Lab-02.dll

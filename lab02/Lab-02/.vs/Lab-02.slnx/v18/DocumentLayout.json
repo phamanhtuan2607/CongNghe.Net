@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PhamAnhTuan\\Ky8\\CongNghe.Net\\lab02\\Lab-02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AA67FB43-A63A-A090-6331-7A06A6856609}|Lab-02.csproj|d:\\phamanhtuan\\ky8\\congnghe.net\\lab02\\lab-02\\lab_02_ex3_ex4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA67FB43-A63A-A090-6331-7A06A6856609}|Lab-02.csproj|solutionrelative:lab_02_ex3_ex4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA67FB43-A63A-A090-6331-7A06A6856609}|Lab-02.csproj|d:\\phamanhtuan\\ky8\\congnghe.net\\lab02\\lab-02\\lab_02_ex1_ex2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA67FB43-A63A-A090-6331-7A06A6856609}|Lab-02.csproj|solutionrelative:lab_02_ex1_ex2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA67FB43-A63A-A090-6331-7A06A6856609}|Lab-02.csproj|d:\\phamanhtuan\\ky8\\congnghe.net\\lab02\\lab-02\\lab-02.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{AA67FB43-A63A-A090-6331-7A06A6856609}|Lab-02.csproj|solutionrelative:lab-02.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Lab-02",
+              "DocumentMoniker": "D:\\PhamAnhTuan\\Ky8\\CongNghe.Net\\lab02\\Lab-02\\Lab-02.csproj",
+              "RelativeDocumentMoniker": "Lab-02.csproj",
+              "ToolTip": "D:\\PhamAnhTuan\\Ky8\\CongNghe.Net\\lab02\\Lab-02\\Lab-02.csproj",
+              "RelativeToolTip": "Lab-02.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-13T13:07:10.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab_02_ex3_ex4.cs",
+              "DocumentMoniker": "D:\\PhamAnhTuan\\Ky8\\CongNghe.Net\\lab02\\Lab-02\\lab_02_ex3_ex4.cs",
+              "RelativeDocumentMoniker": "lab_02_ex3_ex4.cs",
+              "ToolTip": "D:\\PhamAnhTuan\\Ky8\\CongNghe.Net\\lab02\\Lab-02\\lab_02_ex3_ex4.cs",
+              "RelativeToolTip": "lab_02_ex3_ex4.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAwwB0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T12:31:12.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "lab_02_ex1_ex2.cs",
+              "DocumentMoniker": "D:\\PhamAnhTuan\\Ky8\\CongNghe.Net\\lab02\\Lab-02\\lab_02_ex1_ex2.cs",
+              "RelativeDocumentMoniker": "lab_02_ex1_ex2.cs",
+              "ToolTip": "D:\\PhamAnhTuan\\Ky8\\CongNghe.Net\\lab02\\Lab-02\\lab_02_ex1_ex2.cs",
+              "RelativeToolTip": "lab_02_ex1_ex2.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAUwI4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T11:20:07.896Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

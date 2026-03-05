@@ -1,0 +1,16 @@
+D:\PhamAnhTuan\Ky8\CongNghe.Net\QuanLySinhVien\Lab-06-QuanLySinhVien\bin\Debug\net10.0-windows\Lab-06-QuanLySinhVien.exe
+D:\PhamAnhTuan\Ky8\CongNghe.Net\QuanLySinhVien\Lab-06-QuanLySinhVien\bin\Debug\net10.0-windows\Lab-06-QuanLySinhVien.deps.json
+D:\PhamAnhTuan\Ky8\CongNghe.Net\QuanLySinhVien\Lab-06-QuanLySinhVien\bin\Debug\net10.0-windows\Lab-06-QuanLySinhVien.runtimeconfig.json
+D:\PhamAnhTuan\Ky8\CongNghe.Net\QuanLySinhVien\Lab-06-QuanLySinhVien\bin\Debug\net10.0-windows\Lab-06-QuanLySinhVien.dll
+D:\PhamAnhTuan\Ky8\CongNghe.Net\QuanLySinhVien\Lab-06-QuanLySinhVien\bin\Debug\net10.0-windows\Lab-06-QuanLySinhVien.pdb
+D:\PhamAnhTuan\Ky8\CongNghe.Net\QuanLySinhVien\Lab-06-QuanLySinhVien\obj\Debug\net10.0-windows\Lab_06_QuanLySinhVien.Form1.resources
+D:\PhamAnhTuan\Ky8\CongNghe.Net\QuanLySinhVien\Lab-06-QuanLySinhVien\obj\Debug\net10.0-windows\Lab-06-QuanLySinhVien.csproj.GenerateResource.cache
+D:\PhamAnhTuan\Ky8\CongNghe.Net\QuanLySinhVien\Lab-06-QuanLySinhVien\obj\Debug\net10.0-windows\Lab-06-QuanLySinhVien.GeneratedMSBuildEditorConfig.editorconfig
+D:\PhamAnhTuan\Ky8\CongNghe.Net\QuanLySinhVien\Lab-06-QuanLySinhVien\obj\Debug\net10.0-windows\Lab-06-QuanLySinhVien.AssemblyInfoInputs.cache
+D:\PhamAnhTuan\Ky8\CongNghe.Net\QuanLySinhVien\Lab-06-QuanLySinhVien\obj\Debug\net10.0-windows\Lab-06-QuanLySinhVien.AssemblyInfo.cs
+D:\PhamAnhTuan\Ky8\CongNghe.Net\QuanLySinhVien\Lab-06-QuanLySinhVien\obj\Debug\net10.0-windows\Lab-06-QuanLySinhVien.csproj.CoreCompileInputs.cache
+D:\PhamAnhTuan\Ky8\CongNghe.Net\QuanLySinhVien\Lab-06-QuanLySinhVien\obj\Debug\net10.0-windows\Lab-06-QuanLySinhVien.dll
+D:\PhamAnhTuan\Ky8\CongNghe.Net\QuanLySinhVien\Lab-06-QuanLySinhVien\obj\Debug\net10.0-windows\refint\Lab-06-QuanLySinhVien.dll
+D:\PhamAnhTuan\Ky8\CongNghe.Net\QuanLySinhVien\Lab-06-QuanLySinhVien\obj\Debug\net10.0-windows\Lab-06-QuanLySinhVien.pdb
+D:\PhamAnhTuan\Ky8\CongNghe.Net\QuanLySinhVien\Lab-06-QuanLySinhVien\obj\Debug\net10.0-windows\Lab-06-QuanLySinhVien.genruntimeconfig.cache
+D:\PhamAnhTuan\Ky8\CongNghe.Net\QuanLySinhVien\Lab-06-QuanLySinhVien\obj\Debug\net10.0-windows\ref\Lab-06-QuanLySinhVien.dll

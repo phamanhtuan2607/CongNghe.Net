@@ -1,0 +1,16 @@
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab05\lab-05-Quan ly tinh tien phong kham rang\bin\Debug\net10.0-windows\lab-05-Quan ly tinh tien phong kham rang.exe
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab05\lab-05-Quan ly tinh tien phong kham rang\bin\Debug\net10.0-windows\lab-05-Quan ly tinh tien phong kham rang.deps.json
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab05\lab-05-Quan ly tinh tien phong kham rang\bin\Debug\net10.0-windows\lab-05-Quan ly tinh tien phong kham rang.runtimeconfig.json
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab05\lab-05-Quan ly tinh tien phong kham rang\bin\Debug\net10.0-windows\lab-05-Quan ly tinh tien phong kham rang.dll
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab05\lab-05-Quan ly tinh tien phong kham rang\bin\Debug\net10.0-windows\lab-05-Quan ly tinh tien phong kham rang.pdb
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab05\lab-05-Quan ly tinh tien phong kham rang\obj\Debug\net10.0-windows\lab_05_Quan_ly_tinh_tien_phong_kham_rang.Form1.resources
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab05\lab-05-Quan ly tinh tien phong kham rang\obj\Debug\net10.0-windows\lab-05-Quan ly tinh tien phong kham rang.csproj.GenerateResource.cache
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab05\lab-05-Quan ly tinh tien phong kham rang\obj\Debug\net10.0-windows\lab-05-Quan ly tinh tien phong kham rang.GeneratedMSBuildEditorConfig.editorconfig
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab05\lab-05-Quan ly tinh tien phong kham rang\obj\Debug\net10.0-windows\lab-05-Quan ly tinh tien phong kham rang.AssemblyInfoInputs.cache
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab05\lab-05-Quan ly tinh tien phong kham rang\obj\Debug\net10.0-windows\lab-05-Quan ly tinh tien phong kham rang.AssemblyInfo.cs
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab05\lab-05-Quan ly tinh tien phong kham rang\obj\Debug\net10.0-windows\lab-05-Quan ly tinh tien phong kham rang.csproj.CoreCompileInputs.cache
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab05\lab-05-Quan ly tinh tien phong kham rang\obj\Debug\net10.0-windows\lab-05-Quan ly tinh tien phong kham rang.dll
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab05\lab-05-Quan ly tinh tien phong kham rang\obj\Debug\net10.0-windows\refint\lab-05-Quan ly tinh tien phong kham rang.dll
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab05\lab-05-Quan ly tinh tien phong kham rang\obj\Debug\net10.0-windows\lab-05-Quan ly tinh tien phong kham rang.pdb
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab05\lab-05-Quan ly tinh tien phong kham rang\obj\Debug\net10.0-windows\lab-05-Quan ly tinh tien phong kham rang.genruntimeconfig.cache
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab05\lab-05-Quan ly tinh tien phong kham rang\obj\Debug\net10.0-windows\ref\lab-05-Quan ly tinh tien phong kham rang.dll

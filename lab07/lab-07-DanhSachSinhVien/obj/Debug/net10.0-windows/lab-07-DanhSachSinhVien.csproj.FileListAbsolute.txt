@@ -1,0 +1,16 @@
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\lab-07-DanhSachSinhVien\bin\Debug\net10.0-windows\lab-07-DanhSachSinhVien.exe
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\lab-07-DanhSachSinhVien\bin\Debug\net10.0-windows\lab-07-DanhSachSinhVien.deps.json
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\lab-07-DanhSachSinhVien\bin\Debug\net10.0-windows\lab-07-DanhSachSinhVien.runtimeconfig.json
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\lab-07-DanhSachSinhVien\bin\Debug\net10.0-windows\lab-07-DanhSachSinhVien.dll
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\lab-07-DanhSachSinhVien\bin\Debug\net10.0-windows\lab-07-DanhSachSinhVien.pdb
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\lab-07-DanhSachSinhVien\obj\Debug\net10.0-windows\lab_07_DanhSachSinhVien.Form1.resources
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\lab-07-DanhSachSinhVien\obj\Debug\net10.0-windows\lab-07-DanhSachSinhVien.csproj.GenerateResource.cache
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\lab-07-DanhSachSinhVien\obj\Debug\net10.0-windows\lab-07-DanhSachSinhVien.GeneratedMSBuildEditorConfig.editorconfig
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\lab-07-DanhSachSinhVien\obj\Debug\net10.0-windows\lab-07-DanhSachSinhVien.AssemblyInfoInputs.cache
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\lab-07-DanhSachSinhVien\obj\Debug\net10.0-windows\lab-07-DanhSachSinhVien.AssemblyInfo.cs
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\lab-07-DanhSachSinhVien\obj\Debug\net10.0-windows\lab-07-DanhSachSinhVien.csproj.CoreCompileInputs.cache
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\lab-07-DanhSachSinhVien\obj\Debug\net10.0-windows\lab-07-DanhSachSinhVien.dll
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\lab-07-DanhSachSinhVien\obj\Debug\net10.0-windows\refint\lab-07-DanhSachSinhVien.dll
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\lab-07-DanhSachSinhVien\obj\Debug\net10.0-windows\lab-07-DanhSachSinhVien.pdb
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\lab-07-DanhSachSinhVien\obj\Debug\net10.0-windows\lab-07-DanhSachSinhVien.genruntimeconfig.cache
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\lab-07-DanhSachSinhVien\obj\Debug\net10.0-windows\ref\lab-07-DanhSachSinhVien.dll

@@ -1,0 +1,16 @@
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\Lab-07-QuanLyNhanVienSuDungListView\bin\Debug\net10.0-windows\Lab-07-QuanLyNhanVienSuDungListView.exe
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\Lab-07-QuanLyNhanVienSuDungListView\bin\Debug\net10.0-windows\Lab-07-QuanLyNhanVienSuDungListView.deps.json
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\Lab-07-QuanLyNhanVienSuDungListView\bin\Debug\net10.0-windows\Lab-07-QuanLyNhanVienSuDungListView.runtimeconfig.json
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\Lab-07-QuanLyNhanVienSuDungListView\bin\Debug\net10.0-windows\Lab-07-QuanLyNhanVienSuDungListView.dll
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\Lab-07-QuanLyNhanVienSuDungListView\bin\Debug\net10.0-windows\Lab-07-QuanLyNhanVienSuDungListView.pdb
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\Lab-07-QuanLyNhanVienSuDungListView\obj\Debug\net10.0-windows\Lab_07_QuanLyNhanVienSuDungListView.Form1.resources
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\Lab-07-QuanLyNhanVienSuDungListView\obj\Debug\net10.0-windows\Lab-07-QuanLyNhanVienSuDungListView.csproj.GenerateResource.cache
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\Lab-07-QuanLyNhanVienSuDungListView\obj\Debug\net10.0-windows\Lab-07-QuanLyNhanVienSuDungListView.GeneratedMSBuildEditorConfig.editorconfig
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\Lab-07-QuanLyNhanVienSuDungListView\obj\Debug\net10.0-windows\Lab-07-QuanLyNhanVienSuDungListView.AssemblyInfoInputs.cache
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\Lab-07-QuanLyNhanVienSuDungListView\obj\Debug\net10.0-windows\Lab-07-QuanLyNhanVienSuDungListView.AssemblyInfo.cs
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\Lab-07-QuanLyNhanVienSuDungListView\obj\Debug\net10.0-windows\Lab-07-QuanLyNhanVienSuDungListView.csproj.CoreCompileInputs.cache
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\Lab-07-QuanLyNhanVienSuDungListView\obj\Debug\net10.0-windows\Lab-07-QuanLyNhanVienSuDungListView.dll
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\Lab-07-QuanLyNhanVienSuDungListView\obj\Debug\net10.0-windows\refint\Lab-07-QuanLyNhanVienSuDungListView.dll
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\Lab-07-QuanLyNhanVienSuDungListView\obj\Debug\net10.0-windows\Lab-07-QuanLyNhanVienSuDungListView.pdb
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\Lab-07-QuanLyNhanVienSuDungListView\obj\Debug\net10.0-windows\Lab-07-QuanLyNhanVienSuDungListView.genruntimeconfig.cache
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab07\Lab-07-QuanLyNhanVienSuDungListView\obj\Debug\net10.0-windows\ref\Lab-07-QuanLyNhanVienSuDungListView.dll

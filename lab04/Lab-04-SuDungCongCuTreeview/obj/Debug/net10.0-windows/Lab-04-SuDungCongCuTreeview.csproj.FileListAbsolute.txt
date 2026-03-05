@@ -1,0 +1,17 @@
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab04\Lab-04-SuDungCongCuTreeview\bin\Debug\net10.0-windows\Lab-04-SuDungCongCuTreeview.exe
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab04\Lab-04-SuDungCongCuTreeview\bin\Debug\net10.0-windows\Lab-04-SuDungCongCuTreeview.deps.json
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab04\Lab-04-SuDungCongCuTreeview\bin\Debug\net10.0-windows\Lab-04-SuDungCongCuTreeview.runtimeconfig.json
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab04\Lab-04-SuDungCongCuTreeview\bin\Debug\net10.0-windows\Lab-04-SuDungCongCuTreeview.dll
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab04\Lab-04-SuDungCongCuTreeview\bin\Debug\net10.0-windows\Lab-04-SuDungCongCuTreeview.pdb
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab04\Lab-04-SuDungCongCuTreeview\obj\Debug\net10.0-windows\Lab_04_SuDungCongCuTreeview.Form1.resources
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab04\Lab-04-SuDungCongCuTreeview\obj\Debug\net10.0-windows\Lab_04_SuDungCongCuTreeview.Properties.Resources.resources
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab04\Lab-04-SuDungCongCuTreeview\obj\Debug\net10.0-windows\Lab-04-SuDungCongCuTreeview.csproj.GenerateResource.cache
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab04\Lab-04-SuDungCongCuTreeview\obj\Debug\net10.0-windows\Lab-04-SuDungCongCuTreeview.GeneratedMSBuildEditorConfig.editorconfig
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab04\Lab-04-SuDungCongCuTreeview\obj\Debug\net10.0-windows\Lab-04-SuDungCongCuTreeview.AssemblyInfoInputs.cache
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab04\Lab-04-SuDungCongCuTreeview\obj\Debug\net10.0-windows\Lab-04-SuDungCongCuTreeview.AssemblyInfo.cs
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab04\Lab-04-SuDungCongCuTreeview\obj\Debug\net10.0-windows\Lab-04-SuDungCongCuTreeview.csproj.CoreCompileInputs.cache
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab04\Lab-04-SuDungCongCuTreeview\obj\Debug\net10.0-windows\Lab-04-SuDungCongCuTreeview.dll
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab04\Lab-04-SuDungCongCuTreeview\obj\Debug\net10.0-windows\refint\Lab-04-SuDungCongCuTreeview.dll
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab04\Lab-04-SuDungCongCuTreeview\obj\Debug\net10.0-windows\Lab-04-SuDungCongCuTreeview.pdb
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab04\Lab-04-SuDungCongCuTreeview\obj\Debug\net10.0-windows\Lab-04-SuDungCongCuTreeview.genruntimeconfig.cache
+D:\PhamAnhTuan\Ky8\CongNghe.Net\lab04\Lab-04-SuDungCongCuTreeview\obj\Debug\net10.0-windows\ref\Lab-04-SuDungCongCuTreeview.dll
